@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T21:29:50.447512+00:00",
+  "updated_at": "2026-12-05T21:17:25.677315+00:00",
   "jobs": [
     {
       "id": "Greenhouse:https://job-boards.greenhouse.io/kalepa/jobs/5992992004",
@@ -47,30 +47,15 @@
       "status": "Saved"
     },
     {
-      "id": "Arbeitnow:https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-localization-tester-ai-ml-cybersecurity-website-uat-46085",
-      "company": "LILT (Production)",
-      "title": "Technical Localization Tester (AI/ML & Cybersecurity) – Website UAT",
-      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-localization-tester-ai-ml-cybersecurity-website-uat-46085",
-      "location": "Remote",
-      "posted": "1796388013",
+      "id": "Arbeitnow:https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-146586",
+      "company": "virtual7 GmbH",
+      "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-146586",
+      "location": "Homeoffice",
+      "posted": "1796484678",
       "source": "Trusted feed · Arbeitnow",
       "shift": "Schedule unconfirmed",
-      "hours": "Contract",
-      "evidence": "Schedule unconfirmed",
-      "clearance": "Not mentioned",
-      "notes": "Third-party feed; confirm on employer career page. Verify schedule, U.S. state eligibility, employer legitimacy, and whether the opening is still active.",
-      "status": "Saved"
-    },
-    {
-      "id": "Arbeitnow:https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-reviewer-ai-ml-cybersecurity-website-localization-multiple-languages-325440",
-      "company": "LILT (Production)",
-      "title": "Technical Reviewer (AI/ML & Cybersecurity) – Website Localization | Multiple Languages",
-      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-reviewer-ai-ml-cybersecurity-website-localization-multiple-languages-325440",
-      "location": "Remote",
-      "posted": "1796388013",
-      "source": "Trusted feed · Arbeitnow",
-      "shift": "Schedule unconfirmed",
-      "hours": "Contract",
+      "hours": "Experienced fulltime permanent",
       "evidence": "Schedule unconfirmed",
       "clearance": "Not mentioned",
       "notes": "Third-party feed; confirm on employer career page. Verify schedule, U.S. state eligibility, employer legitimacy, and whether the opening is still active.",
