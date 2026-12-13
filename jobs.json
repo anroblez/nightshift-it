@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T06:34:07.436640+00:00",
+  "updated_at": "2026-12-13T05:14:21.613464+00:00",
   "jobs": [
     {
       "id": "Greenhouse:https://job-boards.greenhouse.io/kalepa/jobs/5992992004",
@@ -14,21 +14,6 @@
       "evidence": "Schedule unconfirmed",
       "clearance": "Not mentioned",
       "notes": "Employer career-board listing. Verify schedule, U.S. state eligibility, employer legitimacy, and whether the opening is still active.",
-      "status": "Saved"
-    },
-    {
-      "id": "Arbeitnow:https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-customer-incident-response-manager-313067",
-      "company": "ElevenLabs",
-      "title": "Customer Incident Response Manager",
-      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-customer-incident-response-manager-313067",
-      "location": "Remote",
-      "posted": "1796960418",
-      "source": "Trusted feed · Arbeitnow",
-      "shift": "Schedule unconfirmed",
-      "hours": "Full Time",
-      "evidence": "Schedule unconfirmed",
-      "clearance": "Not mentioned",
-      "notes": "Third-party feed; confirm on employer career page. Verify schedule, U.S. state eligibility, employer legitimacy, and whether the opening is still active.",
       "status": "Saved"
     },
     {
