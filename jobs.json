@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T04:24:48.416147+00:00",
+  "updated_at": "2026-12-15T10:50:23.211971+00:00",
   "jobs": [
     {
       "id": "Greenhouse:https://job-boards.greenhouse.io/kalepa/jobs/5992992004",
@@ -14,6 +14,21 @@
       "evidence": "Schedule unconfirmed",
       "clearance": "Not mentioned",
       "notes": "Employer career-board listing. Verify schedule, U.S. state eligibility, employer legitimacy, and whether the opening is still active.",
+      "status": "Saved"
+    },
+    {
+      "id": "Arbeitnow:https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-151416",
+      "company": "virtual7 GmbH",
+      "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-151416",
+      "location": "Homeoffice",
+      "posted": "1797263491",
+      "source": "Trusted feed · Arbeitnow",
+      "shift": "Schedule unconfirmed",
+      "hours": "Experienced fulltime permanent",
+      "evidence": "Schedule unconfirmed",
+      "clearance": "Not mentioned",
+      "notes": "Third-party feed; confirm on employer career page. Verify schedule, U.S. state eligibility, employer legitimacy, and whether the opening is still active.",
       "status": "Saved"
     },
     {
