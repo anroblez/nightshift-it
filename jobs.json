@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-15T10:50:23.211971+00:00",
+  "updated_at": "2026-12-16T06:34:21.666180+00:00",
   "jobs": [
+    {
+      "id": "Greenhouse:https://job-boards.greenhouse.io/perfectserve/jobs/6293522004",
+      "company": "PerfectServe",
+      "title": "Support Specialist - Tier 1 - US Remote",
+      "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6293522004",
+      "location": "Remote",
+      "posted": "2026-12-15T16:00:31-05:00",
+      "source": "Employer-direct · Greenhouse",
+      "shift": "overnight, evening, weekend",
+      "hours": "",
+      "evidence": "overnight, evening, weekend",
+      "clearance": "Not mentioned",
+      "notes": "Employer career-board listing. Verify schedule, U.S. state eligibility, employer legitimacy, and whether the opening is still active.",
+      "status": "Saved"
+    },
     {
       "id": "Greenhouse:https://job-boards.greenhouse.io/kalepa/jobs/5992992004",
       "company": "Kalepa",
@@ -14,21 +29,6 @@
       "evidence": "Schedule unconfirmed",
       "clearance": "Not mentioned",
       "notes": "Employer career-board listing. Verify schedule, U.S. state eligibility, employer legitimacy, and whether the opening is still active.",
-      "status": "Saved"
-    },
-    {
-      "id": "Arbeitnow:https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-151416",
-      "company": "virtual7 GmbH",
-      "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d)",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-151416",
-      "location": "Homeoffice",
-      "posted": "1797263491",
-      "source": "Trusted feed · Arbeitnow",
-      "shift": "Schedule unconfirmed",
-      "hours": "Experienced fulltime permanent",
-      "evidence": "Schedule unconfirmed",
-      "clearance": "Not mentioned",
-      "notes": "Third-party feed; confirm on employer career page. Verify schedule, U.S. state eligibility, employer legitimacy, and whether the opening is still active.",
       "status": "Saved"
     },
     {
