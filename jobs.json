@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:08:27.309605+00:00",
+  "updated_at": "2026-12-19T17:38:55.549335+00:00",
   "jobs": [
     {
       "id": "Greenhouse:https://job-boards.greenhouse.io/perfectserve/jobs/6293522004",
@@ -17,18 +17,18 @@
       "status": "Saved"
     },
     {
-      "id": "Greenhouse:https://job-boards.greenhouse.io/kalepa/jobs/5992992004",
-      "company": "Kalepa",
-      "title": "Technical Support Engineer",
-      "url": "https://job-boards.greenhouse.io/kalepa/jobs/5992992004",
-      "location": "USA (Remote)",
-      "posted": "2026-12-09T17:07:11-05:00",
-      "source": "Employer-direct · Greenhouse",
+      "id": "Arbeitnow:https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-239044",
+      "company": "virtual7 GmbH",
+      "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-239044",
+      "location": "Homeoffice",
+      "posted": "1797629494",
+      "source": "Trusted feed · Arbeitnow",
       "shift": "Schedule unconfirmed",
-      "hours": "",
+      "hours": "Experienced fulltime permanent",
       "evidence": "Schedule unconfirmed",
       "clearance": "Not mentioned",
-      "notes": "Employer career-board listing. Verify schedule, U.S. state eligibility, employer legitimacy, and whether the opening is still active.",
+      "notes": "Third-party feed; confirm on employer career page. Verify schedule, U.S. state eligibility, employer legitimacy, and whether the opening is still active.",
       "status": "Saved"
     },
     {
