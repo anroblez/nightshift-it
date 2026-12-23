@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:55:32.395311+00:00",
+  "updated_at": "2026-12-23T19:36:27.603613+00:00",
   "jobs": [
     {
       "id": "Greenhouse:https://job-boards.greenhouse.io/perfectserve/jobs/6293522004",
@@ -14,6 +14,21 @@
       "evidence": "overnight, evening, weekend",
       "clearance": "Not mentioned",
       "notes": "Employer career-board listing. Verify schedule, U.S. state eligibility, employer legitimacy, and whether the opening is still active.",
+      "status": "Saved"
+    },
+    {
+      "id": "Arbeitnow:https://www.arbeitnow.com/jobs/companies/lovable/remote-technical-support-engineer-apac-79152",
+      "company": "Lovable",
+      "title": "Technical Support Engineer (APAC)",
+      "url": "https://www.arbeitnow.com/jobs/companies/lovable/remote-technical-support-engineer-apac-79152",
+      "location": "Remote",
+      "posted": "1797986413",
+      "source": "Trusted feed · Arbeitnow",
+      "shift": "weekend",
+      "hours": "Full Time",
+      "evidence": "weekend",
+      "clearance": "Not mentioned",
+      "notes": "Third-party feed; confirm on employer career page. Verify schedule, U.S. state eligibility, employer legitimacy, and whether the opening is still active.",
       "status": "Saved"
     },
     {
